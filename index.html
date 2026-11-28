@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Online Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Mini Shop</h1>
+        <p>Find your favourite products</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Our Products</h2>
+            <div id="productList"></div>
+        </section>
+
+        <section>
+            <h2>Your Cart</h2>
+            <p>Items: <span id="cartCount">0</span></p>
+            <div id="cartItems"></div>
+            <h3>Total: ₹<span id="cartTotal">0</span></h3>
+            <button id="checkoutBtn">Checkout</button>
+        </section>
+    </main>
+
+    <div id="checkoutModal" class="modal">
+        <div class="modal-content">
+            <h2>Order Preview</h2>
+            <div id="orderSummary"></div>
+            <button id="closeModal">Close</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
